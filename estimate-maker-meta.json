@@ -1,0 +1,8 @@
+{
+  "urls": [
+    "https://photo-app-us-875898588568.us-central1.run.app"
+  ],
+  "freeDocumentsPerMonth": 3,
+  "lifetimeStarterAICredits": 50,
+  "voiceAIEnabled": false
+}

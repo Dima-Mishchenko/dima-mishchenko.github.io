@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Support &amp; FAQ — Estimate AI: Invoice Maker</title>
+    <style>
+      :root {
+        --bg-color: #f7f7f5;
+        --primary-color: #059669;
+        --accent-color: #10b981;
+        --text-main: #111315;
+        --text-secondary: #4b5563;
+        --card-bg: #ffffff;
+        --border-color: #e5e7eb;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-main);
+        line-height: 1.65;
+        margin: 0;
+        padding: 0;
+      }
+
+      header {
+        background-color: var(--card-bg);
+        border-bottom: 1px solid var(--border-color);
+        padding: 18px 20px;
+        text-align: center;
+      }
+
+      .logo-container {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        text-decoration: none;
+        color: var(--text-main);
+      }
+
+      .logo-mark {
+        width: 40px;
+        height: 40px;
+        border-radius: 11px;
+        background: linear-gradient(135deg, #181a1f, #0d0f12);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 12px rgba(5, 150, 105, 0.22);
+      }
+
+      .logo-text {
+        font-size: 20px;
+        font-weight: 800;
+        letter-spacing: -0.4px;
+      }
+
+      .container {
+        max-width: 820px;
+        margin: 36px auto;
+        padding: 0 20px;
+      }
+
+      .card {
+        background-color: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 4px 20px rgba(17, 19, 21, 0.03);
+      }
+
+      h1 {
+        font-size: 28px;
+        font-weight: 800;
+        margin: 0 0 8px;
+        text-align: center;
+      }
+
+      .subtitle {
+        font-size: 16px;
+        color: var(--text-secondary);
+        text-align: center;
+        margin: 0 0 32px;
+      }
+
+      h2 {
+        font-size: 19px;
+        font-weight: 700;
+        margin-top: 30px;
+        margin-bottom: 14px;
+        border-bottom: 2px solid var(--bg-color);
+        padding-bottom: 8px;
+        color: var(--primary-color);
+      }
+
+      h3 {
+        font-size: 16px;
+        font-weight: 700;
+        margin-top: 18px;
+        margin-bottom: 6px;
+        color: var(--text-main);
+      }
+
+      p,
+      li {
+        font-size: 15px;
+        color: var(--text-secondary);
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      .contact-box {
+        margin-top: 32px;
+        padding: 24px;
+        background-color: #ecfdf5;
+        border: 1px solid #a7f3d0;
+        border-radius: 16px;
+        text-align: center;
+      }
+
+      .contact-btn {
+        display: inline-block;
+        margin-top: 12px;
+        padding: 12px 26px;
+        background-color: #111315;
+        color: #ffffff;
+        font-weight: 600;
+        font-size: 15px;
+        text-decoration: none;
+        border-radius: 999px;
+      }
+
+      .contact-btn:hover {
+        background-color: var(--primary-color);
+      }
+
+      footer {
+        text-align: center;
+        margin: 28px 0 44px;
+        font-size: 13px;
+        color: var(--text-secondary);
+      }
+
+      footer a {
+        color: var(--primary-color);
+        text-decoration: none;
+        margin: 0 10px;
+      }
+
+      @media (max-width: 600px) {
+        .card {
+          padding: 24px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="support.html" class="logo-container">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 1 0 6 0V6a3 3 0 0 0-3-3Z" fill="#10B981"/>
+            <path d="M6 11a1 1 0 1 0-2 0 8 8 0 0 0 7 7.93V21H8a1 1 0 1 0 0 2h8a1 1 0 1 0 0-2h-3v-2.07A8 8 0 0 0 20 11a1 1 0 1 0-2 0 6 6 0 1 1-12 0Z" fill="#10B981"/>
+          </svg>
+        </span>
+        <span class="logo-text">Estimate AI</span>
+      </a>
+    </header>
+
+    <main class="container">
+      <div class="card">
+        <h1>Support &amp; FAQ</h1>
+        <p class="subtitle">
+          Help with Voice-to-Estimate AI, Work Orders, Change Orders, PDFs,
+          on-site signatures, and Pro / Lifetime plans.
+        </p>
+
+        <h2>Voice-to-Estimate AI</h2>
+
+        <h3>Does Voice-to-Estimate ever guess or invent prices?</h3>
+        <p>
+          Never. Voice-to-Estimate extracts your spoken scope, quantities, and
+          rates into structured line items while deterministic math calculates
+          every subtotal and grand total. If you omit a unit price, Estimate AI
+          checks your own <strong>Services &amp; Price Book</strong> first and
+          otherwise highlights the row as <strong>Price needed</strong> so you
+          stay in 100% control.
+        </p>
+
+        <h3>Does the app work offline on job sites with no cell signal?</h3>
+        <p>
+          Yes. Estimate AI is offline-first—you can create, edit, sign, and
+          export Estimates, Work Orders, Change Orders, and Invoices with zero
+          internet connection.
+        </p>
+
+        <h2>Estimates, Work Orders, Change Orders &amp; Invoices</h2>
+
+        <h3>How do Change Orders roll into my final Invoice?</h3>
+        <p>
+          Open any Estimate, tap <strong>Add Change Order</strong>, add the
+          extra work, and collect your client's on-site finger signature. When
+          you tap <strong>Convert to Invoice</strong> on the original Estimate,
+          all approved Change Orders are automatically rolled into the final
+          Invoice.
+        </p>
+
+        <h3>Can I hide individual line-item prices and show only the total?</h3>
+        <p>
+          Yes. Inside any document editor, toggle off
+          <strong>Show individual line-item prices on PDF</strong> to display
+          your itemized scope with a single lump-sum total (or hide pricing
+          completely on field Work Orders).
+        </p>
+
+        <h3>Are there payment processing fees or payout holds?</h3>
+        <p>
+          Zero. Add your Zelle, Venmo, Cash App, PayPal, or Check details in
+          <strong>Settings &rarr; Business &amp; 0%-Fee Payment Info</strong>
+          and Estimate AI renders a crisp payment block and QR code directly on
+          your PDFs so clients pay you straight with 0% app fees and zero holds.
+        </p>
+
+        <h2>Plans, Lifetime Unlock &amp; Data Ownership</h2>
+
+        <h3>What is included in Free, Pro, and Lifetime Core?</h3>
+        <ul>
+          <li>
+            <strong>Free:</strong> Up to 3 new documents per month, offline
+            storage, on-device signatures, and PDF/CSV exports.
+          </li>
+          <li>
+            <strong>Pro (Monthly or Annual):</strong> Unlimited Estimates, Work
+            Orders, Change Orders, and Invoices, watermark-free PDFs, and
+            unlimited Voice-to-Estimate AI.
+          </li>
+          <li>
+            <strong>Lifetime Core (One-Time):</strong> Unlimited core offline
+            documents, signatures, and watermark-free PDFs forever, plus 50
+            starter Voice-to-Estimate AI credits (refillable anytime).
+          </li>
+        </ul>
+
+        <h3>What happens to my invoices if I cancel Pro?</h3>
+        <p>
+          Your data is never held hostage. You keep permanent read access and
+          full PDF/CSV export access to every estimate and invoice you ever
+          created.
+        </p>
+
+        <h3>How do I restore or manage my subscription?</h3>
+        <p>
+          Open <strong>Settings</strong> inside Estimate AI and tap
+          <strong>Restore Purchases</strong> or <strong>Manage Subscription</strong>,
+          or manage anytime in
+          <strong>iPhone Settings &rarr; [Your Name] &rarr; Subscriptions</strong>.
+        </p>
+
+        <div class="contact-box">
+          <h3 style="margin-top: 0">Need personal help from the developer?</h3>
+          <p style="margin-bottom: 4px">
+            Real human support — no AI bot runaround. We typically reply within
+            24 hours.
+          </p>
+          <a
+            href="mailto:dimdos95@gmail.com?subject=Estimate%20AI%20Support"
+            class="contact-btn"
+            >Email Support</a
+          >
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <p style="margin-top: 12px">&copy; 2026 Estimate AI: Invoice Maker. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
