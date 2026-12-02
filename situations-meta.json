@@ -1,0 +1,19 @@
+{
+  "backendUrls": [
+    "http://127.0.0.1:8000",
+    "http://localhost:8000"
+  ],
+  "activeDeltaMode": "9am",
+  "featuredTickers": [
+    "NVDA",
+    "ORCL",
+    "TSM",
+    "MSFT",
+    "AAPL",
+    "GOLD"
+  ],
+  "enablePaperTrading": true,
+  "enableContagionGraph": true,
+  "enableAutonomousWatchdog": true,
+  "breakingAnnouncement": null
+}
