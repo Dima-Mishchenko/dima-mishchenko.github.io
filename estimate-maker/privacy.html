@@ -144,7 +144,7 @@
     <main class="container">
       <div class="card">
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Effective Date: December 22, 2026</p>
+        <p class="last-updated">Effective Date: December 23, 2026</p>
 
         <p>
           Estimate AI: Invoice Maker ("we," "our," or "the App") is built
@@ -179,8 +179,10 @@
             Voice AI prompt, the app sends the recording, any text you entered,
             currency and language settings to our server over HTTPS. Your notes
             may include client details. If the catalog and draft currencies
-            match, the request includes your full catalog, including descriptions,
-            units, prices, tax settings and internal costs. Our server uses app
+            match, the app sends up to 150 catalog items, including names,
+            descriptions, units, rates, tax settings and internal costs. Older
+            builds may send the full matching catalog to our server, which uses
+            only the first 150 items. Our server uses app
             user and device identifiers and Apple App Attest data to authenticate
             requests.
           </li>
@@ -190,7 +192,11 @@
             recording or text, including any accompanying notes, and may include
             names, descriptions, units, rates and tax settings from up to 150
             catalog entries. The catalog's internal cost field is excluded from
-            the AI prompt.
+            the AI prompt. Our server uses it to match costs to your own items.
+            If you say or type sensitive information, including costs, it can
+            still be part of the recording or text. Only share client information
+            you have permission to use. We use the Gemini API and may use
+            Google Cloud Vertex AI as a fallback.
           </li>
           <li>
             <strong>Your choice.</strong> Choose Cancel to prevent that request
@@ -199,6 +205,25 @@
             can prepare a basic draft from text on your device.
           </li>
         </ul>
+
+        <h3>Cloud processing and retention</h3>
+        <p>
+          Google may retain inputs and outputs for abuse monitoring under its
+          <a href="https://ai.google.dev/gemini-api/docs/usage-policies">Gemini API policies</a>
+          or its separate
+          <a href="https://docs.cloud.google.com/gemini/platform/models/safety/abuse-monitoring">Vertex AI rules</a>.
+          Retention depends on the service, model and applicable security or legal requirements.
+          These records are separate from your documents in the app.
+        </p>
+        <p>
+          To authenticate requests, troubleshoot errors and prevent abuse,
+          our service records security events that can include app and device
+          identifiers, IP addresses and technical diagnostics. Our default
+          Google Cloud application logs expire after 30 days. Separate
+          authentication and error alerts sent via Telegram can include these
+          details and may remain until deleted. The voice extraction endpoint
+          is excluded from Telegram request and response logging.
+        </p>
 
         <h2>3. Payments &amp; In-App Purchases</h2>
         <ul>
@@ -237,6 +262,18 @@
             Settings.
           </li>
         </ul>
+
+        <p>
+          You can decline each future cloud request by choosing Cancel.
+          Removing the app or deleting a local document does not erase cloud
+          logs, alerts or provider records. To ask for access to or deletion of
+          cloud records, email
+          <a href="mailto:dimdos95@gmail.com">dimdos95@gmail.com</a>
+          with the approximate request date, time and time zone. Please leave
+          out customer documents and recordings. We may need to verify your
+          request. We will explain any records we cannot identify or delete,
+          including records retained for security or legal reasons.
+        </p>
 
         <h2>5. Children's Privacy</h2>
         <p>
