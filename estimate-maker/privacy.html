@@ -144,7 +144,7 @@
     <main class="container">
       <div class="card">
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Effective Date: December 2, 2026</p>
+        <p class="last-updated">Effective Date: December 22, 2026</p>
 
         <p>
           Estimate AI: Invoice Maker ("we," "our," or "the App") is built
@@ -169,22 +169,34 @@
         <h2>2. Voice-to-Estimate AI &amp; Device Permissions</h2>
         <ul>
           <li>
-            <strong>Microphone &amp; Speech Recognition:</strong> Used only when
-            you tap the microphone in Voice-to-Estimate to transcribe spoken job
-            notes. Speech recognition runs on-device via Apple's Speech
-            framework whenever supported by your device.
+            <strong>Recording and dictation.</strong> You can type job notes or
+            use the microphone. Depending on connectivity and settings, the app
+            records audio for cloud transcription or uses Apple Speech on your
+            device. Microphone access alone does not authorize an upload.
           </li>
           <li>
-            <strong>AI Structured Extraction:</strong> When cloud Voice-to-Estimate
-            extraction is active, only the text transcript of your spoken job
-            note and matching catalog item names/units are sent over encrypted
-            HTTPS (authenticated with Apple App Attest) solely to return
-            structured line items. Transcripts are processed transiently and are
-            not stored permanently or used to train third-party AI models.
+            <strong>What you share.</strong> When you choose Continue in the
+            Voice AI prompt, the app sends the recording, any text you entered,
+            currency and language settings to our server over HTTPS. Your notes
+            may include client details. If the catalog and draft currencies
+            match, the request includes your full catalog, including descriptions,
+            units, prices, tax settings and internal costs. Our server uses app
+            user and device identifiers and Apple App Attest data to authenticate
+            requests.
           </li>
           <li>
-            <strong>Offline Fallback:</strong> When offline, Voice-to-Estimate
-            parses your job note deterministically right on your device.
+            <strong>AI processing.</strong> Our server uses Google Gemini to
+            transcribe recordings and prepare draft line items. It sends the
+            recording or text, including any accompanying notes, and may include
+            names, descriptions, units, rates and tax settings from up to 150
+            catalog entries. The catalog's internal cost field is excluded from
+            the AI prompt.
+          </li>
+          <li>
+            <strong>Your choice.</strong> Choose Cancel to prevent that request
+            from being sent. You can still prepare estimates manually. Built-in
+            examples run locally. When cloud extraction is unavailable, the app
+            can prepare a basic draft from text on your device.
           </li>
         </ul>
 
